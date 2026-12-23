@@ -17,7 +17,7 @@
   </head>
   <body>
     <h1>Privacy Policy</h1>
-    <p class="muted">Moonbun Orbs · Effective date: November 25, 2026</p>
+    <p class="muted">Moonbun Orbs · Effective date: December 23, 2026</p>
 
     <p>
       This policy explains what information the mobile game <strong>Moonbun Orbs</strong> (the "Game"), made by Moonbun
@@ -30,9 +30,14 @@
     <table>
       <tr><th>Data</th><th>Collected by</th><th>Purpose</th></tr>
       <tr>
-        <td>Anonymous player ID (a random identifier created when you first open the Game; no name, email or login)</td>
+        <td>Anonymous player ID (a random identifier created when you first open the Game; it contains no name or email address, and no login is needed to play)</td>
         <td>Supabase (our game backend)</td>
         <td>Linking your cloud save and purchases to you, server time for offline earnings, transfer codes for moving to a new phone</td>
+      </tr>
+      <tr>
+        <td>Google account information (optional, version 1.1 and later): if you choose to sign in with Google in the Game, your Google account identifier, email address, name and profile picture link, as provided by Google. It is linked to your player ID. The Game only displays the email address.</td>
+        <td>Google (sign-in) and Supabase</td>
+        <td>Saving your progress to your Google account so you can get it back on a new phone, and recognizing which saved progress is yours. Not used for advertising.</td>
       </tr>
       <tr>
         <td>Game data: progress (board, coins, gems, levels, gear and gear sets, crew, Star Pets, Star Pass progress, Nebula Trials floors, Gear Ticket count and draw guarantee counter), play time, game settings, counts of rewarded ads watched, and a record of the in-game items you received</td>
@@ -60,6 +65,11 @@
         <td>Finding and fixing bugs and crashes. Deleted automatically after 30 days.</td>
       </tr>
       <tr>
+        <td>Gameplay statistics: a random session ID; when a session starts and how long it lasts; tutorial steps; the highest unit level reached and Big Bangs; which ad rewards you watched or skipped and how many interstitial ads were shown; shop screens opened and in-app purchase results (product and result only, no prices or payment details); offline earnings claims; app version, build number, platform and game language. Linked to your anonymous player ID; no advertising ID.</td>
+        <td>Supabase</td>
+        <td>Understanding where players get stuck and improving the Game's balance and features. Not used for advertising and not shared with advertisers or data brokers. Deleted automatically after 60 days.</td>
+      </tr>
+      <tr>
         <td>Advertising identifiers (IDFA on iOS if you allow tracking, Android Advertising ID / App Set ID), approximate location derived from IP address, ad interactions, device and diagnostic information</td>
         <td>Google AdMob</td>
         <td>Showing ads, measuring ad performance, preventing ad fraud</td>
@@ -72,17 +82,19 @@
     </table>
     </div>
     <p>
-      We do not collect your name, contacts, photos or precise location. Data is sent over encrypted connections (HTTPS).
+      We do not collect your contacts, photos or precise location. We do not collect your name or email address unless you choose to sign in with Google or write to us by email. Data is sent over encrypted connections (HTTPS).
+      We do not use third-party analytics SDKs; gameplay statistics are stored in our own game database.
       Reminder notifications are scheduled on your device by the Game itself; no notification data is sent to us, and you
       can turn them off in <em>Settings</em> or in your phone's settings.
     </p>
 
-    <h2>2. Advertising and your choices</h2>
+    <h2>2. Advertising, statistics and your choices</h2>
     <ul>
       <li>On iOS, the Game asks for permission before using your advertising identifier for tracking (App Tracking Transparency). You can change this at any time in iOS Settings → Privacy &amp; Security → Tracking.</li>
       <li>If you are in the European Economic Area, the UK or Switzerland, or another region where consent is required, a consent form from Google is shown before personalized ads are served. You can change your choice at any time in the Game: <em>Settings → Ad privacy settings</em>.</li>
       <li>On Android you can opt out of personalized ads by deleting your advertising ID in your device settings (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your device).</li>
       <li>Purchasing <em>Remove Ads</em>, or an active <em>Captain's Club</em> membership, removes interstitial ads and lets you collect ad rewards without watching an ad.</li>
+      <li>Gameplay statistics: in the European Economic Area, the UK and Switzerland (and other regions where consent is required) they are off unless you turn on <em>Settings → Share gameplay statistics</em>. Elsewhere they are on by default and you can turn them off there at any time. Turning them off stops sending right away and discards unsent statistics on your device.</li>
     </ul>
     <p>Google's use of data is described at <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
 
@@ -90,6 +102,7 @@
     <ul>
       <li><strong>Supabase</strong> – game backend and database (<a href="https://supabase.com/privacy">privacy policy</a>)</li>
       <li><strong>RevenueCat</strong> – in-app purchase validation and subscription management (<a href="https://www.revenuecat.com/privacy/">privacy policy</a>)</li>
+      <li><strong>Google Sign-In</strong> – optional sign-in with a Google account (<a href="https://policies.google.com/privacy">privacy policy</a>). Google confirms who you are and sends the Game the account information listed in section 1. The Game does not receive your Google password and cannot read your Gmail, contacts, Drive or other Google data.</li>
       <li><strong>Google AdMob</strong> – advertising (<a href="https://policies.google.com/privacy">privacy policy</a>)</li>
       <li><strong>Google Play / Apple App Store</strong> – payments; we never receive your payment card details.</li>
     </ul>
@@ -100,10 +113,12 @@
 
     <h2>4. How long we keep data</h2>
     <ul>
-      <li><strong>Game data and player ID</strong>: kept until you delete it (see below), so your progress is not lost if you take a long break.</li>
-      <li><strong>Purchase records</strong>: after you delete your data, we keep a record of each purchase (product, order ID, date) without your player ID, as long as required for refunds, tax, accounting and fraud prevention. This also stops the same purchase from being delivered twice.</li>
+      <li><strong>Game data, player ID and Google account information</strong>: kept until you delete it (see below), so your progress is not lost if you take a long break.</li>
+      <li><strong>Earlier player IDs</strong>: when you move your progress to another phone or to a Google account, the player ID you used before is closed and its saved progress is emptied. The closed ID itself, and a Google account that was linked to it, stay in our database until you ask us to delete them (see below).</li>
+      <li><strong>Purchase records</strong>: after you delete your data, we keep a record of each purchase (product, order ID, date) without the player ID that owned it, as long as required for refunds, tax, accounting and fraud prevention. This also stops the same purchase from being delivered twice. If a purchase was moved between player IDs, the record also keeps the random player ID that owned it first, for the same reasons.</li>
       <li><strong>Technical logs</strong>: kept for a limited time by Supabase and then deleted automatically.</li>
       <li><strong>Error reports</strong>: deleted automatically after 30 days.</li>
+      <li><strong>Gameplay statistics</strong>: deleted automatically 60 days after they are collected.</li>
       <li><strong>Emails</strong>: kept as long as needed to answer you and follow up.</li>
     </ul>
     <p>
@@ -111,10 +126,10 @@
       on-device data in your device backup to your Google account; this is controlled by Google and your device settings.
     </p>
 
-    <h2 id="delete">5. Deleting your data</h2>
+    <h2 id="delete">5. Deleting your Moonbun Orbs account and data</h2>
     <ul>
       <li><strong>In the Game</strong>: open <em>Settings → Delete my data</em>. This permanently deletes your game data on
-        your phone and on our server, your player ID, transfer codes and error reports, and your customer record at RevenueCat. It needs
+        your phone and on our server, your player ID, transfer codes, error reports and gameplay statistics, and your customer record at RevenueCat. If you signed in with Google, it also deletes the link to your Google account and the Google account information we stored; your Google account itself is not affected. It needs
         an internet connection and cannot be undone. One-time purchases such as <em>Remove Ads</em> can be restored later
         with <em>Restore Purchases</em>; purchased gems cannot.</li>
       <li>Data held by Google for advertising (for example your advertising ID and ad interactions) is controlled by
@@ -126,16 +141,17 @@
         and, if you have it, the <em>Player ID</em> shown in the Game under <em>Settings</em>. We will delete your data within
         30 days and confirm by email. Without a Player ID we cannot tell which anonymous record is yours; in that case we
         will explain what else can help (for example the date and store order ID of a purchase), and any data we cannot
-        link to you stays anonymous.</li>
+        link to you stays anonymous. If you signed in with Google, writing from that email address also lets us find your record. Write to us as well if you want a closed earlier player ID deleted (see section 4).</li>
       <li>Deleting your data does <strong>not</strong> cancel a subscription. Cancel <em>Captain's Club</em> in your Google
         Play or App Store subscription settings.</li>
     </ul>
 
     <h2>6. Legal basis and your rights</h2>
     <p>
-      Where the GDPR or similar laws apply, we process data to provide the Game you asked for (cloud save, purchases), for
-      our legitimate interests in keeping the Game secure, fair and working (anti-cheat, logs, error reports), to meet legal obligations (purchase
-      records), and with your consent for personalized ads.
+      Where the GDPR or similar laws apply, we process data to provide the Game you asked for (cloud save, purchases, optional Google sign-in), for
+      our legitimate interests in keeping the Game secure, fair and working (anti-cheat, logs, error reports) and improving
+      the Game (gameplay statistics outside the EEA, the UK and Switzerland), to meet legal obligations (purchase
+      records), and with your consent for personalized ads and for gameplay statistics in the EEA, the UK and Switzerland.
     </p>
     <p>
       Depending on where you live (for example under the GDPR or the California Consumer Privacy Act), you may have the
@@ -144,7 +160,7 @@
     </p>
 
     <h2>7. Changes</h2>
-    <p>We may update this policy. The effective date above will change and significant changes will be announced in the Game.</p>
+    <p>We may update this policy. The effective date above will change and significant changes will be announced in the Game or in the release notes on its store page.</p>
 
     <h2>8. Contact</h2>
     <p>Developer: Moonbun Studio. Questions or requests (including data deletion): <a href="mailto:pocketcometgamesdev@gmail.com">pocketcometgamesdev@gmail.com</a>. You can also use <em>Settings → Report a problem</em> in the Game.</p>
