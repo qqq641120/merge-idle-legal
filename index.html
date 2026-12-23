@@ -40,7 +40,7 @@
         <td>Saving your progress to your Google account so you can get it back on a new phone, and recognizing which saved progress is yours. Not used for advertising.</td>
       </tr>
       <tr>
-        <td>Game data: progress (board, coins, gems, levels, gear and gear sets, crew, Star Pets, Star Pass progress, Nebula Trials floors, Gear Ticket count and draw guarantee counter), play time, game settings, counts of rewarded ads watched, and a record of the in-game items you received</td>
+        <td>Game data: progress (board, coins, gems, levels, gear and gear sets, crew, Star Pets, Star Pass progress, Nebula Trials floors, Gear Ticket count and draw guarantee counter), play time, counts of rewarded ads watched, and a record of the in-game items you received</td>
         <td>Supabase</td>
         <td>Cloud save and restore, calculating offline earnings, preventing cheating</td>
       </tr>
@@ -60,12 +60,12 @@
         <td>Running and securing the service, investigating errors and abuse. Kept for a limited time.</td>
       </tr>
       <tr>
-        <td>Error reports, sent automatically when the Game runs into an error: the error message and where in the Game's code it happened (stack trace), app version and build number, platform (Android or iOS), language setting, WebView engine version and time. Before sending, the Game shortens web addresses to the file name and removes email addresses, IP addresses, player IDs, order numbers, transfer codes and similar details from the text. Each report is linked to your anonymous player ID.</td>
+        <td>Error reports, sent automatically when the Game runs into an error: the error message and where in the Game's code it happened (stack trace), app version and build number, platform (Android or iOS), language setting, WebView engine version and time. Before sending, the Game shortens web addresses to the file name and removes email addresses, IP addresses, player IDs, order numbers, transfer codes and similar details from the text. Each report is linked to your player ID.</td>
         <td>Supabase</td>
         <td>Finding and fixing bugs and crashes. Deleted automatically after 30 days.</td>
       </tr>
       <tr>
-        <td>Gameplay statistics: a random session ID; when a session starts and how long it lasts; tutorial steps; the highest unit level reached and Big Bangs; which ad rewards you watched or skipped and how many interstitial ads were shown; shop screens opened and in-app purchase results (product and result only, no prices or payment details); offline earnings claims; app version, build number, platform and game language. Linked to your anonymous player ID; no advertising ID.</td>
+        <td>Gameplay statistics: a random session ID; when a session starts and how long it lasts; total play time; tutorial steps; the highest unit level reached and Big Bangs; counts of merges, buys, unlocked cells and new discoveries; which ad rewards you watched or skipped and how many interstitial ads were shown or failed to load; shop screens opened, products tapped and in-app purchase results (product, screen, result, failure reason and number of earlier purchases; no prices or payment details); whether you have made a purchase or removed ads; offline earnings claims; app version, build number, platform and game language. Linked to your player ID; no advertising ID.</td>
         <td>Supabase</td>
         <td>Understanding where players get stuck and improving the Game's balance and features. Not used for advertising and not shared with advertisers or data brokers. Deleted automatically after 60 days.</td>
       </tr>
@@ -75,7 +75,7 @@
         <td>Showing ads, measuring ad performance, preventing ad fraud</td>
       </tr>
       <tr>
-        <td>Your email address and anything you write, if you contact us by email (for example via <em>Settings → Report a problem</em>, which also fills in your Player ID, app version and device type)</td>
+        <td>Your email address and anything you write, if you contact us by email (for example via <em>Settings → Report a problem</em>, which also fills in your Player ID, app version, device type and language)</td>
         <td>Us (by email)</td>
         <td>Answering your message and fixing problems</td>
       </tr>
@@ -114,7 +114,7 @@
     <h2>4. How long we keep data</h2>
     <ul>
       <li><strong>Game data, player ID and Google account information</strong>: kept until you delete it (see below), so your progress is not lost if you take a long break.</li>
-      <li><strong>Earlier player IDs</strong>: when you move your progress to another phone or to a Google account, the player ID you used before is closed and its saved progress is emptied. The closed ID itself, and a Google account that was linked to it, stay in our database until you ask us to delete them (see below).</li>
+      <li><strong>Earlier player IDs</strong>: when you use a transfer code, or switch to progress already saved in a Google account, the player ID you used before is closed and its saved progress is emptied. Linking Google for the first time keeps your current player ID. The closed ID, basic records such as its highest level, its RevenueCat record and any Google account linked to it stay until you ask us to delete them (see below).</li>
       <li><strong>Purchase records</strong>: after you delete your data, we keep a record of each purchase (product, order ID, date) without the player ID that owned it, as long as required for refunds, tax, accounting and fraud prevention. This also stops the same purchase from being delivered twice. If a purchase was moved between player IDs, the record also keeps the random player ID that owned it first, for the same reasons.</li>
       <li><strong>Technical logs</strong>: kept for a limited time by Supabase and then deleted automatically.</li>
       <li><strong>Error reports</strong>: deleted automatically after 30 days.</li>
@@ -131,7 +131,8 @@
       <li><strong>In the Game</strong>: open <em>Settings → Delete my data</em>. This permanently deletes your game data on
         your phone and on our server, your player ID, transfer codes, error reports and gameplay statistics, and your customer record at RevenueCat. If you signed in with Google, it also deletes the link to your Google account and the Google account information we stored; your Google account itself is not affected. It needs
         an internet connection and cannot be undone. One-time purchases such as <em>Remove Ads</em> can be restored later
-        with <em>Restore Purchases</em>; purchased gems cannot.</li>
+        with <em>Restore Purchases</em>; purchased gems cannot. This covers your current player ID only; email us to delete
+        earlier ones. We keep purchase records as described in section 4.</li>
       <li>Data held by Google for advertising (for example your advertising ID and ad interactions) is controlled by
         Google and is not deleted by the Game. See
         <a href="https://policies.google.com/technologies/partner-sites">how Google uses this information</a> and manage
